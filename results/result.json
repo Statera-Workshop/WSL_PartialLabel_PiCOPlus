@@ -1,0 +1,17 @@
+{
+ "name": "wslb_pico_plus",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8828,
+ "chance": 0.878,
+ "first10_loss": 0.7425,
+ "last10_loss": 0.37261,
+ "gpu_h": 0.017,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 14:48",
+ "notes": "PiCO+ (Wang et al. 2022) reduced: PRODEN-style candidate-restricted label weights + prototype contrast (EMA class prototypes 0.99 on 128-d projections, InfoNCE T 0.1 to the prototype of the current label) + clean-sample selection: crops whose prototype-nearest class lies outside the candidate set are down-weighted (0.1) - here with noisy candidate sets (true label dropped for 10 % of the crops); candidate set = true + 2 random, true label dropped for 0.099 of the crops (reference: classifier-consistent loss on the same noisy sets), 4000 steps; seed 777"
+}
